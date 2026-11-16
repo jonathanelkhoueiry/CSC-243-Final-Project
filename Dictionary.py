@@ -2703,6 +2703,326 @@ equipment = {
         "type": "Hotel",
         "name": "Fire Alarm System",
         "status": "Available"
+    },
+    "0542":{
+        "type": "Clothing",
+        "name": "Sewing Machine",
+        "status": "Available"
+    },
+    "0543":{
+        "type": "Clothing",
+        "name": "Overclock Machine",
+        "status": "Available"
+    },
+    "0544":{
+        "type": "Clothing",
+        "name": "Embroidering Machine",
+        "status": "Available"
+    },
+    "0545":{
+        "type": "Clothing",
+        "name": "Fabric Cutting Machine",
+        "status": "Available"
+    },
+    "0546":{
+        "type": "Clothing",
+        "name": "Fabric Spreading Machine",
+        "status": "Available"
+    },
+    "0547":{
+        "type": "Clothing",
+        "name": "Steam Iron Machine",
+        "status": "Available"
+    },
+    "0548":{
+        "type": "Clothing",
+        "name": "Heat Press Machine",
+        "status": "Available"
+    },
+    "0549":{
+        "type": "Clothing",
+        "name": "Knitting Machine",
+        "status": "Available"
+    },
+    "0550":{
+        "type": "Clothing",
+        "name": "Button Attaching Machine",
+        "status": "Available"
+    },
+    "0551":{
+        "type": "Clothing",
+        "name": "Zipper Attaching Machine",
+        "status": "Available"
+    },
+    "0552":{
+        "type": "Clothing",
+        "name": "Fabric Printing Machine",
+        "status": "Available"
+    },
+    "0553":{
+        "type": "Clothing",
+        "name": "Mannequin Machine",
+        "status": "Available"
+    },
+    "0554":{
+        "type": "Clothing",
+        "name": "Industrial Machine",
+        "status": "Available"
+    },
+    "0555":{
+        "type": "Clothing",
+        "name": "Garment Folding Machine",
+        "status": "Available"
+    },
+    "0556":{
+        "type": "Clothing",
+        "name": "Clothing Rack",
+        "status": "Available"
+    },
+    "0557":{
+        "type": "Manufacturing",
+        "name": "CNC",
+        "status": "Available"
+    },
+    "0558":{
+        "type": "Manufacturing",
+        "name": "Lathe",
+        "status": "Available"
+    },
+    "0559":{
+        "type": "Manufacturing",
+        "name": "Milling",
+        "status": "Available"
+    },
+    "0560":{
+        "type": "Manufacturing",
+        "name": "Drilling",
+        "status": "Available"
+    },
+    "0561":{
+        "type": "Manufacturing",
+        "name": "Welding",
+        "status": "Available"
+    },
+    "0562":{
+        "type": "Manufacturing",
+        "name": "Industrial Robot",
+        "status": "Available"
+    },
+    "0563":{
+        "type": "Manufacturing",
+        "name": "Conveyor Belt",
+        "status": "Available"
+    },
+    "0564":{
+        "type": "Manufacturing",
+        "name": "Hydraulic Press",
+        "status": "Available"
+    },
+    "0565":{
+        "type": "Manufacturing",
+        "name": "Injection Molding Press",
+        "status": "Available"
+    },
+    "0566":{
+        "type": "Manufacturing",
+        "name": "Industrial Compression",
+        "status": "Available"
+    },
+    "0567":{
+        "type": "Manufacturing",
+        "name": "Forklift",
+        "status": "Available"
+    },
+    "0568":{
+        "type": "Manufacturing",
+        "name": "Industrial Furnace",
+        "status": "Available"
+    },
+    "0569":{
+        "type": "Manufacturing",
+        "name": "Grinding",
+        "status": "Available"
+    },
+    "0570":{
+        "type": "Manufacturing",
+        "name": "Packaging",
+        "status": "Available"
+    },
+    "0571":{
+        "type": "Manufacturing",
+        "name": "Quality Control",
+        "status": "Available"
+    },
+    "0572":{
+        "type": "Manufacturing",
+        "name": "Testing Machine",
+        "status": "Available"
+    },
+    "0573":{
+        "type": "Paper Industry",
+        "name": "Pulping Machine",
+        "status": "Available"
+    },
+    "0574":{
+        "type": "Paper Industry",
+        "name": "Paper Machine",
+        "status": "Available"
+    },
+    "0575":{
+        "type": "Paper Industry",
+        "name": "Wood Chipper",
+        "status": "Available"
+    },
+    "0576":{
+        "type": "Paper Industry",
+        "name": "Pulper",
+        "status": "Available"
+    },
+    "0577":{
+        "type": "Paper Industry",
+        "name": "Screening Machine",
+        "status": "Available"
+    },
+    "0578":{
+        "type": "Paper Industry",
+        "name": "Bleaching",
+        "status": "Available"
+    },
+    "0579":{
+        "type": "Paper Industry",
+        "name": "Refining Machine",
+        "status": "Available"
+    },
+    "0580":{
+        "type": "Paper Industry",
+        "name": "Drying Cylinder",
+        "status": "Available"
+    },
+    "0581":{
+        "type": "Paper Industry",
+        "name": "Calendring Machine",
+        "status": "Available"
+    },
+    "0582":{
+        "type": "Paper Industry",
+        "name": "Paper Reminder",
+        "status": "Available"
+    },
+    "0583":{
+        "type": "Paper Industry",
+        "name": "Slitting Machine",
+        "status": "Available"
+    },
+    "0584":{
+        "type": "Paper Industry",
+        "name": "Coating Machine",
+        "status": "Available"
+    },
+    "0585":{
+        "type": "Paper Industry",
+        "name": "Paper Cutting Machine",
+        "status": "Available"
+    },
+    "0586":{
+        "type": "Paper Industry",
+        "name": "Baling Press",
+        "status": "Available"
+    },
+    "0587":{
+        "type": "Paper Industry",
+        "name": "Industrial Boiler",
+        "status": "Available"
+    },
+    "0588":{
+        "type": "Automotive",
+        "name": "Car Lift",
+        "status": "Available"
+    },
+    "0589":{
+        "type": "Automotive",
+        "name": "Diagnostic Scanner",
+        "status": "Available"
+    },
+    "0590":{
+        "type": "Automotive",
+        "name": "Wheel Alignment",
+        "status": "Available"
+    },
+    "0591":{
+        "type": "Automotive",
+        "name": "Tire Changer",
+        "status": "Available"
+    },
+    "0592":{
+        "type": "Automotive",
+        "name": "Wheel Balancer",
+        "status": "Available"
+    },
+    "0593":{
+        "type": "Automotive",
+        "name": "Engine Hoist",
+        "status": "Available"
+    },
+    "0594":{
+        "type": "Automotive",
+        "name": "Hydraulic Jack",
+        "status": "Available"
+    },
+    "0595":{
+        "type": "Automotive",
+        "name": "Air Compressor",
+        "status": "Available"
+    },
+    "0596":{
+        "type": "Automotive",
+        "name": "Melding Machine",
+        "status": "Available"
+    },
+    "0597":{
+        "type": "Automotive",
+        "name": "Spray Painting",
+        "status": "Available"
+    },
+    "0598":{
+        "type": "Automotive",
+        "name": "Booth",
+        "status": "Available"
+    },
+    "0599":{
+        "type": "Automotive",
+        "name": "Battery",
+        "status": "Available"
+    },
+    "0600":{
+        "type": "Automotive",
+        "name": "Oil Extractor",
+        "status": "Available"
+    },
+    "0601":{
+        "type": "Automotive",
+        "name": "Brake Latte",
+        "status": "Available"
+    },
+    "0602":{
+        "type": "Automotive",
+        "name": "Tongue Wrench",
+        "status": "Available"
+    },
+    "0603":{
+        "type": "Automotive",
+        "name": "Automotive Diagnostic Oscilloscope",
+        "status": "Available"
+    },
+    "0604":{
+        "type": "Automotive",
+        "name": "Motor",
+        "status": "Available"
+    },
+    "0605":{
+        "type": "Automotive",
+        "name": "Wheel",
+        "status": "Available"
     }
  }
 
