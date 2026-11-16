@@ -1574,7 +1574,7 @@ equipment = {
         "name": "Cables",
         "status": "Available"
     },
-    "0136":{
+    "0316":{
         "type": "Electrical",
         "name": "Grounging Equipment",
         "status": "Available"
@@ -1697,6 +1697,11 @@ equipment = {
     "0340":{
         "type": "Transportation",
         "name": "Container Gantry Crane",
+        "status": "Available"
+    },
+    "0341":{
+        "type": "Transportation",
+        "name": "Bicycle",
         "status": "Available"
     },
     "0342":{
@@ -1877,6 +1882,11 @@ equipment = {
     "0377":{
         "type": "Laboratory",
         "name": "Autoclave",
+        "status": "Available"
+    },
+    "0378":{
+        "type": "Laboratory",
+        "name": "Biosafety Cabinet",
         "status": "Available"
     },
     "0379":{
