@@ -3023,18 +3023,286 @@ equipment = {
         "type": "Automotive",
         "name": "Wheel",
         "status": "Available"
+    },
+    "0606":{
+        "type": "Aviation",
+        "name": "Aircraft Engine",
+        "status": "Available"
+    },
+    "0607":{
+        "type": "Aviation",
+        "name": "Landing Gear",
+        "status": "Available"
+    },
+    "0608":{
+        "type": "Aviation",
+        "name": "Radar",
+        "status": "Available"
+    },
+    "0609":{
+        "type": "Aviation",
+        "name": "Altimeter",
+        "status": "Available"
+    },
+    "0610":{
+        "type": "Aviation",
+        "name": "Gyroscope",
+        "status": "Available"
+    },
+    "0611":{
+        "type": "Aviation",
+        "name": "Flight Data",
+        "status": "Available"
+    },
+    "0612":{
+        "type": "Aviation",
+        "name": "Cockpit Display System",
+        "status": "Available"
+    },
+    "0613":{
+        "type": "Aviation",
+        "name": "Aircraft Hydraulic System",
+        "status": "Available"
+    },
+    "0614":{
+        "type": "Aviation",
+        "name": "Oxygen System",
+        "status": "Available"
+    },
+    "0615":{
+        "type": "Aviation",
+        "name": "Aircraft Battery",
+        "status": "Available"
+    },
+    "0616":{
+        "type": "Aviation",
+        "name": "Aircraft Fuel Pump",
+        "status": "Available"
+    },
+    "0617":{
+        "type": "Aviation",
+        "name": "Aircraft Tug",
+        "status": "Available"
+    },
+    "0618":{
+        "type": "Aviation",
+        "name": "GPU",
+        "status": "Available"
+    },
+    "0619":{
+        "type": "Security",
+        "name": "CCTV Camera",
+        "status": "Available"
+    },
+    "0620":{
+        "type": "Security",
+        "name": "Security Alarm",
+        "status": "Available"
+    },
+    "0621":{
+        "type": "Security",
+        "name": "Access Control System",
+        "status": "Available"
+    },
+    "0622":{
+        "type": "Security",
+        "name": "Metal Detector",
+        "status": "Available"
+    },
+    "0623":{
+        "type": "Security",
+        "name": "Biometer Scanner",
+        "status": "Available"
+    },
+    "0624":{
+        "type": "Security",
+        "name": "Motion Sensor",
+        "status": "Available"
+    },
+    "0625":{
+        "type": "Security",
+        "name": "Security Control Panel",
+        "status": "Available"
+    },
+    "0626":{
+        "type": "Security",
+        "name": "Xray Scanner",
+        "status": "Available"
+    },
+    "0627":{
+        "type": "Security",
+        "name": "Security Banner",
+        "status": "Available"
+    },
+    "0628":{
+        "type": "Security",
+        "name": "Fire Detection System",
+        "status": "Available"
+    },
+    "0629":{
+        "type": "Security",
+        "name": "Panic Button",
+        "status": "Available"
+    },
+    "0630":{
+        "type": "Security",
+        "name": "Night Vision Camera",
+        "status": "Available"
+    },
+    "0631":{
+        "type": "Security",
+        "name": "VMS",
+        "status": "Available"
+    },
+    "0632":{
+        "type": "Household",
+        "name": "Refrigirator",
+        "status": "Available"
+    },
+    "0633":{
+        "type": "Household",
+        "name": "Washing Machine",
+        "status": "Available"
+    },
+    "0634":{
+        "type": "Household",
+        "name": "Dishwasher",
+        "status": "Available"
+    },
+    "0635":{
+        "type": "Household",
+        "name": "Microwave Oven",
+        "status": "Available"
+    },
+    "0636":{
+        "type": "Household",
+        "name": "Vaccum Cleaner",
+        "status": "Available"
+    },
+    "0637":{
+        "type": "Household",
+        "name": "AC",
+        "status": "Available"
+    },
+    "0638":{
+        "type": "Household",
+        "name": "Water Heater",
+        "status": "Available"
+    },
+    "0639":{
+        "type": "Household",
+        "name": " Electric Oven",
+        "status": "Available"
+    },
+    "0640":{
+        "type": "Household",
+        "name": "Blender",
+        "status": "Available"
+    },
+    "0641":{
+        "type": "Household",
+        "name": "Coffee Machine",
+        "status": "Available"
+    },
+    "0642":{
+        "type": "Household",
+        "name": "Electric Kettle",
+        "status": "Available"
+    },
+    "0643":{
+        "type": "Household",
+        "name": " Clothes Dryer",
+        "status": "Available"
+    },
+    "0644":{
+        "type": "Household",
+        "name": "Iron",
+        "status": "Available"
+    },
+    "0645":{
+        "type": "Household",
+        "name": "Food Proccessor",
+        "status": "Available"
+    },
+    "0646":{
+        "type": "Household",
+        "name": "Water Pump",
+        "status": "Available"
+    },
+    "0647":{
+        "type": "Military",
+        "name": "Military Truck",
+        "status": "Available"
+    },
+    "0648":{
+        "type": "Military",
+        "name": "APC",
+        "status": "Available"
+    },
+    "0649":{
+        "type": "Military",
+        "name": "Tank",
+        "status": "Available"
+    },
+    "0650":{
+        "type": "Military",
+        "name": "Helicopter",
+        "status": "Available"
+    },
+    "0651":{
+        "type": "Military",
+        "name": "Aircraft",
+        "status": "Available"
+    },
+    "0652":{
+        "type": "Military",
+        "name": "Radar",
+        "status": "Available"
+    },
+    "0653":{
+        "type": "Military",
+        "name": "Night Vision Goggles",
+        "status": "Available"
+    },
+    "0654":{
+        "type": "Military",
+        "name": " Radio",
+        "status": "Available"
+    },
+    "0655":{
+        "type": "Military",
+        "name": "Bullet Proof Vest",
+        "status": "Available"
+    },
+    "0656":{
+        "type": "Military",
+        "name": "Helmet",
+        "status": "Available"
+    },
+    "0657":{
+        "type": "Military",
+        "name": "Binoculars",
+        "status": "Available"
+    },
+    "0658":{
+        "type": "Military",
+        "name": " Tent",
+        "status": "Available"
+    },
+    "0659":{
+        "type": "Military",
+        "name": "Portable Water Perification",
+        "status": "Available"
+    },
+    "0660":{
+        "type": "Military",
+        "name": "Medical Kit",
+        "status": "Available"
+    },
+    "0661":{
+        "type": "Military",
+        "name": "Fied Generator",
+        "status": "Available"
     }
  }
 
-ids = sorted(equipment.keys())
-
-print("Total equipment:", len(equipment))
-print("First ID:", ids[0])
-print("Last ID:", ids[-1])
-
-expected = [f"{i:04d}" for i in range(1, len(equipment) + 1)]
-
-if ids == expected:
-    print("All IDs are correct!")
-else:
-    print("There are missing or incorrectly numbered IDs.")
