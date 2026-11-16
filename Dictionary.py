@@ -1913,6 +1913,446 @@ equipment = {
         "type": "Laboratory",
         "name": "Incubator",
         "status": "Available"
+    },
+    "0384":{
+        "type": "Computer",
+        "name": "CPU",
+        "status": "Available"
+    },
+    "0385":{
+        "type": "Computer",
+        "name": "RAM",
+        "status": "Available"
+    },
+    "0386":{
+        "type": "Computer",
+        "name": "GPU",
+        "status": "Available"
+    },
+    "0387":{
+        "type": "Computer",
+        "name": "Mouse",
+        "status": "Available"
+    },
+    "0388":{
+        "type": "Computer",
+        "name": "Keyboard",
+        "status": "Available"
+    },
+    "0389":{
+        "type": "Computer",
+        "name": "Headphones",
+        "status": "Available"
+    },
+    "0390":{
+        "type": "Computer",
+        "name": "Monitor",
+        "status": "Available"
+    },
+    "0391":{
+        "type": "Computer",
+        "name": "Motherboard",
+        "status": "Available"
+    },
+    "0392":{
+        "type": "Computer",
+        "name": "SSD",
+        "status": "Available"
+    },
+    "0393":{
+        "type": "Computer",
+        "name": "Hard Drive",
+        "status": "Available"
+    },
+    "0394":{
+        "type": "Computer",
+        "name": "PSU",
+        "status": "Available"
+    },
+    "0395":{
+        "type": "Computer",
+        "name": "Cooling System",
+        "status": "Available"
+    },
+    "0396":{
+        "type": "Computer",
+        "name": "Printer",
+        "status": "Available"
+    },
+    "0397":{
+        "type": "Computer",
+        "name": "UPS",
+        "status": "Available"
+    },
+    "0398":{
+        "type": "Computer",
+        "name": "Router",
+        "status": "Available"
+    },
+    "0399":{
+        "type": "Computer",
+        "name": "External Storage Drive",
+        "status": "Available"
+    },
+    "0400":{
+        "type": "Broadcasting",
+        "name": "Camera",
+        "status": "Available"
+    },
+    "0401":{
+        "type": "Broadcasting",
+        "name": "Microphone",
+        "status": "Available"
+    },
+    "0402":{
+        "type": "Broadcasting",
+        "name": "Audio Mixing",
+        "status": "Available"
+    },
+    "0403":{
+        "type": "Broadcasting",
+        "name": "Video Switcher",
+        "status": "Available"
+    },
+    "0404":{
+        "type": "Broadcasting",
+        "name": "Lighting System",
+        "status": "Available"
+    },
+    "0405":{
+        "type": "Broadcasting",
+        "name": "Telepromter",
+        "status": "Available"
+    },
+    "0406":{
+        "type": "Broadcasting",
+        "name": "Video Console",
+        "status": "Available"
+    },
+    "0407":{
+        "type": "Broadcasting",
+        "name": "Monitor",
+        "status": "Available"
+    },
+    "0408":{
+        "type": "Broadcasting",
+        "name": "Headphones",
+        "status": "Available"
+    },
+    "0409":{
+        "type": "Broadcasting",
+        "name": "Radio Transmitter",
+        "status": "Available"
+    },
+    "0410":{
+        "type": "Broadcasting",
+        "name": "Satelite Antenna",
+        "status": "Available"
+    },
+    "0411":{
+        "type": "Broadcasting",
+        "name": "Broadcasting Antenna",
+        "status": "Available"
+    },
+    "0412":{
+        "type": "Broadcasting",
+        "name": "Graphics",
+        "status": "Available"
+    },
+    "0413":{
+        "type": "Broadcasting",
+        "name": "OB",
+        "status": "Available"
+    },
+    "0414":{
+        "type": "HVAC",
+        "name": "Chiller",
+        "status": "Available"
+    },
+    "0415":{
+        "type": "HVAC",
+        "name": "AHU",
+        "status": "Available"
+    },
+    "0416":{
+        "type": "HVAC",
+        "name": "Air Conditioning",
+        "status": "Available"
+    },
+    "0417":{
+        "type": "HVAC",
+        "name": "Plit Air",
+        "status": "Available"
+    },
+    "0418":{
+        "type": "HVAC",
+        "name": "Furance",
+        "status": "Available"
+    },
+    "0419":{
+        "type": "HVAC",
+        "name": "Heat Pump",
+        "status": "Available"
+    },
+    "0420":{
+        "type": "HVAC",
+        "name": "Boiler",
+        "status": "Available"
+    },
+    "0421":{
+        "type": "HVAC",
+        "name": "FCU",
+        "status": "Available"
+    },
+    "0422":{
+        "type": "HVAC",
+        "name": "Cooling Tower",
+        "status": "Available"
+    },
+    "0423":{
+        "type": "HVAC",
+        "name": "Ventilation Fan",
+        "status": "Available"
+    },
+    "0424":{
+        "type": "HVAC",
+        "name": "Air Filter",
+        "status": "Available"
+    },
+    "0425":{
+        "type": "HVAC",
+        "name": "Thermostat",
+        "status": "Available"
+    },
+    "0426":{
+        "type": "HVAC",
+        "name": "Compressor",
+        "status": "Available"
+    },
+    "0427":{
+        "type": "HVAC",
+        "name": "Condensor",
+        "status": "Available"
+    },
+    "0428":{
+        "type": "HVAC",
+        "name": "Evaporator",
+        "status": "Available"
+    },
+    "0429":{
+        "type": "Wastewater Treatment",
+        "name": "Bar Screen",
+        "status": "Available"
+    },
+    "0430":{
+        "type": "Wastewater Treatment",
+        "name": "Grit Chamber",
+        "status": "Available"
+    },
+    "0431":{
+        "type": "Wastewater Treatment",
+        "name": "Pump",
+        "status": "Available"
+    },
+    "0432":{
+        "type": "Wastewater Treatment",
+        "name": "Conveyor",
+        "status": "Available"
+    },
+    "0433":{
+        "type": "Wastewater Treatment",
+        "name": "Oil Separator",
+        "status": "Available"
+    },
+    "0434":{
+        "type": "Wastewater Treatment",
+        "name": "Primary Clarifier",
+        "status": "Available"
+    },
+    "0435":{
+        "type": "Wastewater Treatment",
+        "name": "Aerotion Tank",
+        "status": "Available"
+    },
+    "0436":{
+        "type": "Wastewater Treatment",
+        "name": "Blauers",
+        "status": "Available"
+    },
+    "0437":{
+        "type": "Wastewater Treatment",
+        "name": "Diffusers",
+        "status": "Available"
+    },
+    "0438":{
+        "type": "Wastewater Treatment",
+        "name": "Sludge Scraper",
+        "status": "Available"
+    },
+    "0439":{
+        "type": "Wastewater Treatment",
+        "name": "Sludge Thickener",
+        "status": "Available"
+    },
+    "0440":{
+        "type": "Wastewater Treatment",
+        "name": "Filter Press",
+        "status": "Available"
+    },
+    "0441":{
+        "type": "Wastewater Treatment",
+        "name": "Disinfenction System",
+        "status": "Available"
+    },
+    "0442":{
+        "type": "Wastewater Treatment",
+        "name": "Water Flow Meter",
+        "status": "Available"
+    },
+    "0443":{
+        "type": "Maritime",
+        "name": "Radar",
+        "status": "Available"
+    },
+    "0444":{
+        "type": "Maritime",
+        "name": "GPS",
+        "status": "Available"
+    },
+    "0445":{
+        "type": "Maritime",
+        "name": "Compass",
+        "status": "Available"
+    },
+    "0446":{
+        "type": "Maritime",
+        "name": "Echo Sounder",
+        "status": "Available"
+    },
+    "0447":{
+        "type": "Maritime",
+        "name": "UHF Radio",
+        "status": "Available"
+    },
+    "0448":{
+        "type": "Maritime",
+        "name": "Life Board",
+        "status": "Available"
+    },
+    "0449":{
+        "type": "Maritime",
+        "name": "Life Raft",
+        "status": "Available"
+    },
+    "0450":{
+        "type": "Maritime",
+        "name": "Anchor",
+        "status": "Available"
+    },
+    "0451":{
+        "type": "Maritime",
+        "name": "Mouring urinch",
+        "status": "Available"
+    },
+    "0452":{
+        "type": "Maritime",
+        "name": "Marine Engine",
+        "status": "Available"
+    },
+    "0453":{
+        "type": "Maritime",
+        "name": "Propellor",
+        "status": "Available"
+    },
+    "0454":{
+        "type": "Maritime",
+        "name": "Bulge Pump",
+        "status": "Available"
+    },
+    "0455":{
+        "type": "Maritime",
+        "name": "Fire Extinguisher",
+        "status": "Available"
+    },
+    "0456":{
+        "type": "Maritime",
+        "name": "Stearing Gear",
+        "status": "Available"
+    },
+    "0457":{
+        "type": "Maritime",
+        "name": "AIS",
+        "status": "Available"
+    },
+    "0458":{
+        "type": "Logistics",
+        "name": "Forklift",
+        "status": "Available"
+    },
+    "0459":{
+        "type": "Logistics",
+        "name": "Pallet Jack",
+        "status": "Available"
+    },
+    "0460":{
+        "type": "Logistics",
+        "name": "Conveyor Belt",
+        "status": "Available"
+    },
+    "0461":{
+        "type": "Logistics",
+        "name": "Hand Truck",
+        "status": "Available"
+    },
+    "0462":{
+        "type": "Logistics",
+        "name": "Warehouse",
+        "status": "Available"
+    },
+    "0463":{
+        "type": "Logistics",
+        "name": "Racking",
+        "status": "Available"
+    },
+    "0464":{
+        "type": "Logistics",
+        "name": "Reach Truck",
+        "status": "Available"
+    },
+    "0465":{
+        "type": "Logistics",
+        "name": "Dock leveler",
+        "status": "Available"
+    },
+    "0466":{
+        "type": "Logistics",
+        "name": "Container",
+        "status": "Available"
+    },
+    "0467":{
+        "type": "Logistics",
+        "name": "Crane",
+        "status": "Available"
+    },
+    "0468":{
+        "type": "Logistics",
+        "name": "Barcode Scanner",
+        "status": "Available"
+    },
+    "0462":{
+        "type": "Logistics",
+        "name": "Weighing Scale",
+        "status": "Available"
+    },
+    "0473":{
+        "type": "Logistics",
+        "name": "GPS",
+        "status": "Available"
+    },
+    "0474":{
+        "type": "Logistics",
+        "name": "Packaging Machine",
+        "status": "Available"
     }
     
  }
