@@ -1048,7 +1048,468 @@ equipment = {
         "type": "Track",
         "name": "Long Jump Equipment",
         "status":"Available"
+    },
+    "0211":{
+        "type": "Karting",
+        "name":"Go-Kart",
+        "status":"Available"
+    },
+    "0212":{
+        "type": "Karting",
+        "name":"Racing Helmet",
+        "status":"Available"
+    },
+    "0213":{
+        "type": "Karting",
+        "name":"Racing Suit",
+        "status":"Available"
+    },
+    "0214":{
+        "type": "Karting",
+        "name":"Racing Gloves",
+        "status":"Available"
+    },
+    "0215":{
+        "type": "Karting",
+        "name":"Racing Shoes",
+        "status":"Available"
+    },
+    "0216":{
+        "type": "Karting",
+        "name":"Rib Protection",
+        "status":"Available"
+    },
+    "0217":{
+        "type": "Karting",
+        "name":"Neck Protection",
+        "status":"Available"
+    },
+    "0218":{
+        "type": "Karting",
+        "name":"Balaclava",
+        "status":"Available"
+    },
+    "0219":{
+        "type": "Karting",
+        "name":"Racing Tires",
+        "status":"Available"
+    },
+    "0220":{
+        "type": "Karting",
+        "name":"Racing Steering Wheel",
+        "status":"Available"
+    },
+    "0221":{
+        "type": "Karting",
+        "name":"Racing Seat",
+        "status":"Available"
+    },
+    "0222":{
+        "type": "Karting",
+        "name":"Braking System",
+        "status":"Available"
+    },
+    "0223":{
+        "type": "Karting",
+        "name":"Racing Bag",
+        "status":"Available"
+    },
+    "0224":{
+        "type": "Karting",
+        "name":"Timer",
+        "status":"Available"
+    },
+    "0225":{
+        "type": "Karting",
+        "name":"Data Logger",
+        "status":"Available"
+    },
+    "0226":{
+        "type": "Rugby",
+        "name":"Rugby Ball",
+        "status":"Available"
+    },
+    "0227":{
+        "type": "Rugby",
+        "name":"Shorts",
+        "status":"Available"
+    },
+    "0228":{
+        "type": "Rugby",
+        "name":"Boots",
+        "status":"Available"
+    },
+    "0229":{
+        "type": "Rugby",
+        "name":"Jersey",
+        "status":"Available"
+    },
+    "0230":{
+        "type": "Rugby",
+        "name":"Socks",
+        "status":"Available"
+    },
+    "0231":{
+        "type": "Rugby",
+        "name":"Scrum cap",
+        "status":"Available"
+    },
+    "0232":{
+        "type": "Rugby",
+        "name":"Shoulder Pad",
+        "status":"Available"
+    },
+    "0233":{
+        "type": "Rugby",
+        "name":"Mouth Guard",
+        "status":"Available"
+    },
+    "0234":{
+        "type": "Rugby",
+        "name":"Padded Shorts",
+        "status":"Available"
+    },
+    "0235":{
+        "type": "Rugby",
+        "name":"Tape",
+        "status":"Available"
+    },
+    "0236":{
+        "type": "Rugby",
+        "name":"Kicking tee",
+        "status":"Available"
+    },
+    "0237":{
+        "type": "Rugby",
+        "name":"Goalposts",
+        "status":"Available"
+    },
+    "0238":{
+        "type": "Rugby",
+        "name":"Tackle Bag",
+        "status":"Available"
+    },
+    "0239":{
+        "type": "Rugby",
+        "name":"Scrum Machine",
+        "status":"Available"
+    },
+    "0240":{
+        "type": "Rugby",
+        "name":"Tackle Shield",
+        "status":"Available"
+    },
+    "0241":{
+        "type": "Construction",
+        "name":"Excavator",
+        "status":"Available"
+    },
+    "0242":{
+        "type": "Construction",
+        "name":"Bulldozer",
+        "status":"Available"
+    },
+    "0243":{
+        "type": "Construction",
+        "name":"Wheel Loader",
+        "status":"Available"
+    },
+    "0244":{
+        "type": "Construction",
+        "name":"Tower Crane",
+        "status":"Available"
+    },
+    "0245":{
+        "type": "Construction",
+        "name":"Dump Truck",
+        "status":"Available"
+    },
+    "0246":{
+        "type": "Construction",
+        "name":"Concrete Mixture Truck",
+        "status":"Available"
+    },
+    "0247":{
+        "type": "Construction",
+        "name":"Concrete Pump",
+        "status":"Available"
+    },
+    "0248":{
+        "type": "Construction",
+        "name":"Mobile Crane",
+        "status":"Available"
+    },
+    "0249":{
+        "type": "Construction",
+        "name":"Road Roller",
+        "status":"Available"
+    },
+    "0250":{
+        "type": "Construction",
+        "name":"Forklift",
+        "status":"Available"
+    },
+    "0251":{
+        "type": "Construction",
+        "name":"Scaffolding",
+        "status":"Available"
+    },
+    "0252":{
+        "type": "Construction",
+        "name":"Concrete Vibrator",
+        "status":"Available"
+    },
+    "0253":{
+        "type": "Construction",
+        "name":"Plate Compactor",
+        "status":"Available"
+    },
+    "0254":{
+        "type": "Construction",
+        "name":"Generator",
+        "status":"Available"
+    },
+    "0255":{
+        "type": "Construction",
+        "name":"Air Compressor",
+        "status":"Available"
+    },
+    "0256":{
+        "type": "Industrial",
+        "name":"CNC",
+        "status":"Available"
+    },
+    "0257":{
+        "type": "Industrial",
+        "name":"Hydraulic Press",
+        "status":"Available"
+    },
+    "0258":{
+        "type": "Industrial",
+        "name":"Air Compressor",
+        "status":"Available"
+    },
+    "0259":{
+        "type": "Industrial",
+        "name":"Generator",
+        "status":"Available"
+    },
+    "0260":{
+        "type": "Industrial",
+        "name":"Pump Conveyor Belts",
+        "status":"Available"
+    },
+    "0261":{
+        "type": "Industrial",
+        "name":"Robotic Arm",
+        "status":"Available"
+    },
+    "0262":{
+        "type": "Industrial",
+        "name":"Forklift",
+        "status":"Available"
+    },
+    "0263":{
+        "type": "Industrial",
+        "name":"Crane",
+        "status":"Available"
+    },
+    "0264":{
+        "type": "Industrial",
+        "name":"Welding Machine",
+        "status":"Available"
+    },
+    "0265":{
+        "type": "Industrial",
+        "name":"Lathe",
+        "status":"Available"
+    },
+    "0266":{
+        "type": "Industrial",
+        "name":"Milling Machine",
+        "status":"Available"
+    },
+    "0267":{
+        "type": "Industrial",
+        "name":"Injection Molding Machine",
+        "status":"Available"
+    },
+    "0268":{
+        "type": "Industrial",
+        "name":"Furnace",
+        "status":"Available"
+    },
+    "0269":{
+        "type": "Industrial",
+        "name":"Packaging Machine",
+        "status":"Available"
+    },
+    "0270":{
+        "type": "Agriculture",
+        "name":"Tractor",
+        "status":"Available"
+    },
+    "0271":{
+        "type": "Agriculture",
+        "name":"Plough",
+        "status":"Available"
+    },
+    "0272":{
+        "type": "Agriculture",
+        "name":"Harrow",
+        "status":"Available"
+    },
+    "0273":{
+        "type": "Agriculture",
+        "name":"Seed Drill",
+        "status":"Available"
+    },
+    "0274":{
+        "type": "Agriculture",
+        "name":"Fertilizer Spreader",
+        "status":"Available"
+    },
+    "0275":{
+        "type": "Agriculture",
+        "name":"Sprayer",
+        "status":"Available"
+    },
+    "0276":{
+        "type": "Agriculture",
+        "name":"Combine Harvester",
+        "status":"Available"
+    },
+    "0277":{
+        "type": "Agriculture",
+        "name":"Baler",
+        "status":"Available"
+    },
+    "0278":{
+        "type": "Agriculture",
+        "name":"Irrigation System",
+        "status":"Available"
+    },
+    "0279":{
+        "type": "Agriculture",
+        "name":"Rotary Triller",
+        "status":"Available"
+    },
+    "0280":{
+        "type": "Agriculture",
+        "name":"Mower",
+        "status":"Available"
+    },
+    "0281":{
+        "type": "Agriculture",
+        "name":"Trailer",
+        "status":"Available"
+    },
+    "0282":{
+        "type": "Agriculture",
+        "name":"Grain Storage Silo",
+        "status":"Available"
+    },
+    "0283":{
+        "type": "Agriculture",
+        "name":"Welding Machine",
+        "status":"Available"
+    },
+    "0284":{
+        "type": "Agriculture",
+        "name":"Greenhouse",
+        "status":"Available"
+    },
+    "0285":{
+        "type": "Agriculture",
+        "name":"Shovels",
+        "status":"Available"
+    },
+    "0286":{
+        "type": "Agriculture",
+        "name":"Rakes",
+        "status":"Available"
+    },
+    "0287":{
+        "type": "Agriculture",
+        "name":"Chainsaws",
+        "status":"Available"
+    },
+    "0288":{
+        "type": "Medical",
+        "name":"Patient Monitor",
+        "status":"Available"
+    },
+    "0289":{
+        "type": "Medical",
+        "name":"ECG",
+        "status":"Available"
+    },
+    "0290":{
+        "type": "Medical",
+        "name":"Ultrasound",
+        "status":"Available"
+    },
+    "0291":{
+        "type": "Medical",
+        "name":"X-Ray",
+        "status":"Available"
+    },
+    "0292":{
+        "type": "Medical",
+        "name":"MRI",
+        "status":"Available"
+    },
+    "0293":{
+        "type": "Medical",
+        "name":"CT Scanner",
+        "status":"Available"
+    },
+    "0294":{
+        "type": "Medical",
+        "name":"Mechanical Ventilation",
+        "status":"Available"
+    },
+    "0295":{
+        "type": "Medical",
+        "name":"Defibrilator",
+        "status":"Available"
+    },
+    "0296":{
+        "type": "Medical",
+        "name":"Infusion Pump",
+        "status":"Available"
+    },
+    "0297":{
+        "type": "Medical",
+        "name":"Syringe Pump",
+        "status":"Available"
+    },
+    "0298":{
+        "type": "Medical",
+        "name":"Anesthesia",
+        "status":"Available"
+    },
+    "0299":{
+        "type": "Medical",
+        "name":"Microscope",
+        "status":"Available"
+    },
+    "0300":{
+        "type": "Medical",
+        "name":"Autoclave",
+        "status":"Available"
+    },
+    "0301":{
+        "type": "Medical",
+        "name":"Oxygen Contrator",
+        "status":"Available"
+    },
+    "0302":{
+        "type": "Medical",
+        "name":"Medical Suction",
+        "status":"Available"
     }
+    
  }
 
 ids = sorted(equipment.keys())
