@@ -1508,6 +1508,401 @@ equipment = {
         "type": "Medical",
         "name":"Medical Suction",
         "status":"Available"
+    },
+    "0303":{
+        "type": "Electrical",
+        "name": "Multimeter",
+        "status": "Available"
+    },
+    "0304":{
+        "type": "Electrical",
+        "name": "Clamp Meter ",
+        "status": "Available"
+    },
+    "0305":{
+        "type": "Electrical",
+        "name": "Megger",
+        "status": "Available"
+    },
+    "0306":{
+        "type": "Electrical",
+        "name": "Votage Tester",
+        "status": "Available"
+    },
+    "0307":{
+        "type": "Electrical",
+        "name": "Distribution Panel",
+        "status": "Available"
+    },
+    "0308":{
+        "type": "Electrical",
+        "name": "Circuit Breaker",
+        "status": "Available"
+    },
+    "0309":{
+        "type": "Electrical",
+        "name": "Contacter",
+        "status": "Available"
+    },
+    "0310":{
+        "type": "Electrical",
+        "name": "Transformer",
+        "status": "Available"
+    },
+    "0311":{
+        "type": "Electrical",
+        "name": "Generator",
+        "status": "Available"
+    },
+    "0312":{
+        "type": "Electrical",
+        "name": "Moter",
+        "status": "Available"
+    },
+    "0313":{
+        "type": "Electrical",
+        "name": "VFD",
+        "status": "Available"
+    },
+    "0314":{
+        "type": "Electrical",
+        "name": "VPS",
+        "status": "Available"
+    },
+    "0315":{
+        "type": "Electrical",
+        "name": "Cables",
+        "status": "Available"
+    },
+    "0136":{
+        "type": "Electrical",
+        "name": "Grounging Equipment",
+        "status": "Available"
+    },
+    "0317":{
+        "type": "Electrical",
+        "name": "SPD",
+        "status": "Available"
+    },
+    "0318":{
+        "type": "Mechanical",
+        "name": "CNC",
+        "status": "Available"
+    },
+    "0319":{
+        "type": "Mechanical",
+        "name": "Hydraulic Press",
+        "status": "Available"
+    },
+    "0320":{
+        "type": "Mechanical",
+        "name": "Air Compressor",
+        "status": "Available"
+    },
+    "0321":{
+        "type": "Mechanical",
+        "name": "Generator",
+        "status": "Available"
+    },
+    "0322":{
+        "type": "Mechanical",
+        "name": "Drilling",
+        "status": "Available"
+    },
+    "0323":{
+        "type": "Mechanical",
+        "name": "Grinding",
+        "status": "Available"
+    },
+    "0324":{
+        "type": "Mechanical",
+        "name": "Fan",
+        "status": "Available"
+    },
+    "0325":{
+        "type": "Mechanical",
+        "name": "Hydraulic Cylinder",
+        "status": "Available"
+    },
+    "0326":{
+        "type": "Mechanical",
+        "name": "Chain Haist",
+        "status": "Available"
+    },
+    "0327":{
+        "type": "Mechanical",
+        "name": "Gearbox",
+        "status": "Available"
+    },
+    "0328":{
+        "type": "Mechanical",
+        "name": "Pump",
+        "status": "Available"
+    },
+    "0329":{
+        "type": "Transportation",
+        "name": "Bus",
+        "status": "Available"
+    },
+    "0330":{
+        "type": "Transportation",
+        "name": "Car",
+        "status": "Available"
+    },
+    "0331":{
+        "type": "Transportation",
+        "name": "Moto",
+        "status": "Available"
+    },
+    "0332":{
+        "type": "Transportation",
+        "name": "Train",
+        "status": "Available"
+    },
+    "0333":{
+        "type": "Transportation",
+        "name": "Aircraft",
+        "status": "Available"
+    },
+    "0334":{
+        "type": "Transportation",
+        "name": "Cargo Ship",
+        "status": "Available"
+    },
+    "0335":{
+        "type": "Transportation",
+        "name": "Ferry",
+        "status": "Available"
+    },
+    "0336":{
+        "type": "Transportation",
+        "name": "Ambulance",
+        "status": "Available"
+    },
+    "0337":{
+        "type": "Transportation",
+        "name": "Baggage Tractor",
+        "status": "Available"
+    },
+    "0338":{
+        "type": "Transportation",
+        "name": "Boarding Stairs",
+        "status": "Available"
+    },
+    "0339":{
+        "type": "Transportation",
+        "name": "Reath Stacker",
+        "status": "Available"
+    },
+    "0340":{
+        "type": "Transportation",
+        "name": "Container Gantry Crane",
+        "status": "Available"
+    },
+    "0342":{
+        "type": "Petroleum",
+        "name": "Rig",
+        "status": "Available"
+    },
+    "0343":{
+        "type": "Petroleum",
+        "name": "Mud Pump",
+        "status": "Available"
+    },
+    "0344":{
+        "type": "Petroleum",
+        "name": "BOP",
+        "status": "Available"
+    },
+    "0345":{
+        "type": "Petroleum",
+        "name": "Pump Jack",
+        "status": "Available"
+    },
+    "0346":{
+        "type": "Petroleum",
+        "name": "Wellhead",
+        "status": "Available"
+    },
+    "0347":{
+        "type": "Petroleum",
+        "name": "Oil & Gaz",
+        "status": "Available"
+    },
+    "0348":{
+        "type": "Petroleum",
+        "name": "Seperator",
+        "status": "Available"
+    },
+    "0349":{
+        "type": "Petroleum",
+        "name": "Distalation Column",
+        "status": "Available"
+    },
+    "0350":{
+        "type": "Petroleum",
+        "name": "Heat Exanger",
+        "status": "Available"
+    },
+    "0351":{
+        "type": "Petroleum",
+        "name": "Oil Tank",
+        "status": "Available"
+    },
+    "0352":{
+        "type": "Petroleum",
+        "name": "Pipeline System",
+        "status": "Available"
+    },
+    "0353":{
+        "type": "Petroleum",
+        "name": "Flain Stake",
+        "status": "Available"
+    },
+    "0354":{
+        "type": "Petroleum",
+        "name": "Furnace",
+        "status": "Available"
+    },
+    "0355":{
+        "type": "Petroleum",
+        "name": "Filtration System",
+        "status": "Available"
+    },
+    "0356":{
+        "type": "Mining",
+        "name": "Pickaxes",
+        "status": "Available"
+    },
+    "0357":{
+        "type": "Mining",
+        "name": "Excavator",
+        "status": "Available"
+    },
+    "0358":{
+        "type": "Mining",
+        "name": "Haul Track",
+        "status": "Available"
+    },
+    "0359":{
+        "type": "Mining",
+        "name": "Underground Drilling",
+        "status": "Available"
+    }, 
+    "0360":{
+        "type": "Mining",
+        "name": "Jumbo",
+        "status": "Available"
+    },
+    "0361":{
+        "type": "Mining",
+        "name": "Drilling Rig",
+        "status": "Available"
+    }, 
+    "0362":{
+        "type": "Mining",
+        "name": "LHD",
+        "status": "Available"
+    },
+    "0363":{
+        "type": "Mining",
+        "name": "Jaw Crusher",
+        "status": "Available"
+    },  
+    "0364":{
+        "type": "Mining",
+        "name": "Core Crusher",
+        "status": "Available"
+    },
+    "0365":{
+        "type": "Mining",
+        "name": "Vibrating Screen",
+        "status": "Available"
+    },  
+    "0366":{
+        "type": "Mining",
+        "name": "Conveyer Belt",
+        "status": "Available"
+    },
+    "0367":{
+        "type": "Mining",
+        "name": "Ball Milt",
+        "status": "Available"
+    },
+    "0368":{
+        "type": "Mining",
+        "name": "Flotation",
+        "status": "Available"
+    },
+    "0369":{
+        "type": "Mining",
+        "name": "Magnatic Separator",
+        "status": "Available"
+    },
+    "0370":{
+        "type": "Mining",
+        "name": "Bulldozer",
+        "status": "Available"
+    },
+    "0371":{
+        "type": "Mining",
+        "name": "Ventilation Fan",
+        "status": "Available"
+    },
+    "0372":{
+        "type": "Mining",
+        "name": "Dewatering Pump",
+        "status": "Available"
+    },
+    "0373":{
+        "type": "Laboratory",
+        "name": "Microscope",
+        "status": "Available"
+    },
+    "0374":{
+        "type": "Laboratory",
+        "name": "Analyticale Ballance",
+        "status": "Available"
+    },
+    "0375":{
+        "type": "Laboratory",
+        "name": "Centrifuge",
+        "status": "Available"
+    },
+    "0376":{
+        "type": "Laboratory",
+        "name": "Oven",
+        "status": "Available"
+    },
+    "0377":{
+        "type": "Laboratory",
+        "name": "Autoclave",
+        "status": "Available"
+    },
+    "0379":{
+        "type": "Laboratory",
+        "name": "PH Meter",
+        "status": "Available"
+    },
+    "0380":{
+        "type": "Laboratory",
+        "name": "Fume Head",
+        "status": "Available"
+    },
+    "0381":{
+        "type": "Laboratory",
+        "name": "Micropipette",
+        "status": "Available"
+    },
+    "0382":{
+        "type": "Laboratory",
+        "name": "Hot Plate",
+        "status": "Available"
+    },
+    "0383":{
+        "type": "Laboratory",
+        "name": "Incubator",
+        "status": "Available"
     }
     
  }
