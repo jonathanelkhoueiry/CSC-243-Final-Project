@@ -2339,22 +2339,371 @@ equipment = {
         "name": "Barcode Scanner",
         "status": "Available"
     },
-    "0462":{
+    "0469":{
         "type": "Logistics",
         "name": "Weighing Scale",
         "status": "Available"
     },
-    "0473":{
+    "0470":{
         "type": "Logistics",
         "name": "GPS",
         "status": "Available"
     },
-    "0474":{
+    "0471":{
         "type": "Logistics",
         "name": "Packaging Machine",
         "status": "Available"
+    },
+    "0472":{
+        "type": "Gym",
+        "name": "Treadmill",
+        "status": "Available"
+    },
+    "0473":{
+        "type": "Gym",
+        "name": " Stationary Bike",
+        "status": "Available"
+    },
+    "0474":{
+        "type": "Gym",
+        "name": "Elliptical Machine",
+        "status": "Available"
+    },
+    "0475":{
+        "type": "Gym",
+        "name": "Rowing Machine",
+        "status": "Available"
+    },
+    "0476":{
+        "type": "Gym",
+        "name": " Smith Machine",
+        "status": "Available"
+    },
+    "0477":{
+        "type": "Gym",
+        "name": " Dumbells",
+        "status": "Available"
+    },
+    "0478":{
+        "type": "Gym",
+        "name": " Barbell",
+        "status": "Available"
+    },
+    "0479":{
+        "type": "Gym",
+        "name": " Weight Plates",
+        "status": "Available"
+    },
+    "0480":{
+        "type": "Gym",
+        "name": "Leg Press",
+        "status": "Available"
+    },
+    "0481":{
+        "type": "Gym",
+        "name": " Late Pulldown",
+        "status": "Available"
+    },
+    "0482":{
+        "type": "Gym",
+        "name": "Leg Press",
+        "status": "Available"
+    },
+    "0483":{
+        "type": "Gym",
+        "name": "Chest Press",
+        "status": "Available"
+    },
+    "0484":{
+        "type": "Gym",
+        "name": " Cable Machine ",
+        "status": "Available"
+    },
+    "0485":{
+        "type": "Gym",
+        "name": " leg Extension",
+        "status": "Available"
+    },
+    "0486":{
+        "type": "Gym",
+        "name": "Adjustable Bench",
+        "status": "Available"
+    },
+    "0487":{
+        "type": "Boxing",
+        "name": "Gloves",
+        "status": "Available"
+    },
+    "0488":{
+        "type": "Boxing",
+        "name": "Punching Bag",
+        "status": "Available"
+    },
+    "0489":{
+        "type": "Boxing",
+        "name": "Speed Bag",
+        "status": "Available"
+    },
+    "0490":{
+        "type": "Boxing",
+        "name": "Heavy Bag",
+        "status": "Available"
+    },
+    "0491":{
+        "type": "Boxing",
+        "name": "Hand Wraps",
+        "status": "Available"
+    },
+    "0492":{
+        "type": "Boxing",
+        "name": "Boxing Head Gear",
+        "status": "Available"
+    },
+    "0493":{
+        "type": "Boxing",
+        "name": "Mouth Guard",
+        "status": "Available"
+    },
+    "0494":{
+        "type": "Boxing",
+        "name": "Boxing Shoes",
+        "status": "Available"
+    },
+    "0495":{
+        "type": "Boxing",
+        "name": "Jump Rope",
+        "status": "Available"
+    },
+    "0496":{
+        "type": "Boxing",
+        "name": "Boxing Ring",
+        "status": "Available"
+    },
+    "0497":{
+        "type": "Boxing",
+        "name": "Body Protection",
+        "status": "Available"
+    },
+    "0498":{
+        "type": "Boxing",
+        "name": "Grain Protection",
+        "status": "Available"
+    },
+    "0499":{
+        "type": "Boxing",
+        "name": "Boxing Timer",
+        "status": "Available"
+    },
+    "0500":{
+        "type": "Boxing",
+        "name": "Reflex Ball",
+        "status": "Available"
+    },
+    "0501":{
+        "type": "Cycling",
+        "name": "Bicycle",
+        "status": "Available"
+    },
+    "0502":{
+        "type": "Cycling",
+        "name": "Repair Multitool",
+        "status": "Available"
+    },
+    "0503":{
+        "type": "Cycling",
+        "name": "Helmet",
+        "status": "Available"
+    },
+    "0504":{
+        "type": "Cycling",
+        "name": "Gloves",
+        "status": "Available"
+    },
+    "0505":{
+        "type": "Cycling",
+        "name": "Shoes",
+        "status": "Available"
+    },
+    "0506":{
+        "type": "Cycling",
+        "name": "Water Bottle",
+        "status": "Available"
+    },
+    "0507":{
+        "type": "Cycling",
+        "name": "Bike Pump",
+        "status": "Available"
+    },
+    "0508":{
+        "type": "Cycling",
+        "name": "Spare Inner Tube",
+        "status": "Available"
+    },
+    "0509":{
+        "type": "Cycling",
+        "name": "Tire Repair",
+        "status": "Available"
+    },
+    "0510":{
+        "type": "Cycling",
+        "name": "Bicycle Lock",
+        "status": "Available"
+    },
+    "0511":{
+        "type": "Cycling",
+        "name": "Front Light",
+        "status": "Available"
+    },
+    "0512":{
+        "type": "Cycling",
+        "name": "Rear Light",
+        "status": "Available"
+    },
+    "0513":{
+        "type": "Cycling",
+        "name": "Shorts",
+        "status": "Available"
+    },
+    "0514":{
+        "type": "Cycling",
+        "name": "Bike Computer",
+        "status": "Available"
+    },
+    "0515":{
+        "type": "Education",
+        "name": "Computer",
+        "status": "Available"
+    },
+    "0516":{
+        "type": "Education",
+        "name": "Laptop",
+        "status": "Available"
+    },
+    "0517":{
+        "type": "Education",
+        "name": "Projection",
+        "status": "Available"
+    },
+    "0518":{
+        "type": "Education",
+        "name": "Books",
+        "status": "Available"
+    },
+    "0519":{
+        "type": "Education",
+        "name": "Pens",
+        "status": "Available"
+    },
+    "0520":{
+        "type": "Education",
+        "name": "Whiteboard",
+        "status": "Available"
+    },
+    "0521":{
+        "type": "Education",
+        "name": "Printer",
+        "status": "Available"
+    },
+    "0522":{
+        "type": "Education",
+        "name": "Scanner",
+        "status": "Available"
+    },
+    "0523":{
+        "type": "Education",
+        "name": "Microphone",
+        "status": "Available"
+    },
+    "0524":{
+        "type": "Education",
+        "name": "Speakers",
+        "status": "Available"
+    },
+    "0525":{
+        "type": "Education",
+        "name": "Laboratory",
+        "status": "Available"
+    },
+    "0526":{
+        "type": "Education",
+        "name": "",
+        "status": "Available"
+    },
+    "0527":{
+        "type": "Education",
+        "name": "Microscope",
+        "status": "Available"
+    },
+    "0528":{
+        "type": "Education",
+        "name": "Library",
+        "status": "Available"
+    },
+    "0529":{
+        "type": "Education",
+        "name": "Documents",
+        "status": "Available"
+    },
+    "0530":{
+        "type": "Hotel",
+        "name": "Commercial Refrigirator",
+        "status": "Available"
+    },
+    "0531":{
+        "type": "Hotel",
+        "name": "Commercial Oven",
+        "status": "Available"
+    },
+    "0532":{
+        "type": "Hotel",
+        "name": "Dishwashing Machine",
+        "status": "Available"
+    },
+    "0533":{
+        "type": "Hotel",
+        "name": "Washing Machine",
+        "status": "Available"
+    },
+    "0534":{
+        "type": "Hotel",
+        "name": "Tumble Dryer",
+        "status": "Available"
+    },
+    "0535":{
+        "type": "Hotel",
+        "name": "Vaccum Cleaner",
+        "status": "Available"
+    },
+    "0536":{
+        "type": "Hotel",
+        "name": "AC System",
+        "status": "Available"
+    },
+    "0537":{
+        "type": "Hotel",
+        "name": "Elvator",
+        "status": "Available"
+    },
+    "0538":{
+        "type": "Hotel",
+        "name": "POS Computer",
+        "status": "Available"
+    },
+    "0539":{
+        "type": "Hotel",
+        "name": "Luggage Trolley",
+        "status": "Available"
+    },
+    "0540":{
+        "type": "Hotel",
+        "name": "House Keeping Cart",
+        "status": "Available"
+    },
+    "0541":{
+        "type": "Hotel",
+        "name": "Fire Alarm System",
+        "status": "Available"
     }
-    
  }
 
 ids = sorted(equipment.keys())
