@@ -13,4 +13,19 @@ class Equipment:
             return self.status
         else:
             return "The given ID is not found."
+    def borrow(self):
+    if self.equipment_id not in loaned:
+
+        if self.status == "Available":
+            self.status = "On Loan"
+
+            loaned[self.equipment_id] = self.name
+
+            print("Item is available. Now it's on loan.")
+
+        else:
+            print("Item is not available.")
+
+    else:
+        print("This item is already loaned.")
     
