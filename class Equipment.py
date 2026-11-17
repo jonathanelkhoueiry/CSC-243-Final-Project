@@ -7,25 +7,36 @@ class Equipment:
             self.etype = equipment[equipment_id]["type"]
             self.name = equipment[equipment_id]["name"]
             self.status = equipment[equipment_id]["status"]
-        
     def is_available(self):
         if self.equipment_id in equipment:
             return self.status
         else:
             return "The given ID is not found."
     def borrow(self):
-    if self.equipment_id not in loaned:
-
-        if self.status == "Available":
-            self.status = "On Loan"
-
-            loaned[self.equipment_id] = self.name
-
-            print("Item is available. Now it's on loan.")
-
+        if self.equipment_id in equipment:
+            if self.equipment_id not in loaned:
+                if self.status == "Available":
+                        self.status = "On Loan"
+                        loaned[self.equipment_id] = self.name
+                        print("Item is available. Now it's on loan.")
+                else:
+                    print("Item is not available.")
+            else:
+                print("This item is already loaned.")
         else:
-            print("Item is not available.")
-
-    else:
-        print("This item is already loaned.")
-    
+            print("ID not found.")
+    def return_equipment(self):
+        if self.equipment_id in equipment:
+            if self.equipment_id in loaned:
+                del loaned[self.equipment_id]
+                print("Item returned.")
+            else:
+                print("Item was not on loan.")
+        else:
+            print("ID not found.")
+    def get_details(self):
+        if self.equipment_id in equipment:
+            print(f"Name of {self.equipment_id} is: {self.name}")
+            print(f"Equipment of {self.equipment_id} is: {self.etype}")
+        else:
+            print("ID not found.")
