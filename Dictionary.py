@@ -2626,7 +2626,7 @@ equipment = {
     },
     "0526":{
         "type": "Education",
-        "name": "",
+        "name": "Table",
         "status": "Available"
     },
     "0527":{
