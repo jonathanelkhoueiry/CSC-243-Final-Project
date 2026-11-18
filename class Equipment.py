@@ -1,4 +1,5 @@
 from Dictionary import equipment
+from datetime import date, timedelta
 loaned ={}
 class Equipment:
     def __init__(self, equipment_id):
@@ -17,7 +18,7 @@ class Equipment:
             if self.equipment_id not in loaned:
                 if self.status == "Available":
                         self.status = "On Loan"
-                        loaned[self.equipment_id] = self.name
+                        loaned[self.equipment_id] = {"name": self.name,"borrow_date": date.today(),"due_date": date.today() + timedelta(days=7)}
                         print("Item is available. Now it's on loan.")
                 else:
                     print("Item is not available.")
@@ -29,6 +30,8 @@ class Equipment:
         if self.equipment_id in equipment:
             if self.equipment_id in loaned:
                 del loaned[self.equipment_id]
+                equipment[self.equipment_id]["status"] = "Available"
+                self.status = "Available"
                 print("Item returned.")
             else:
                 print("Item was not on loan.")
