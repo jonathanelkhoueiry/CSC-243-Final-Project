@@ -20,8 +20,7 @@ class Equipment:
                         self.status = "On Loan"
                         loaned[self.equipment_id] = {"name": self.name,"borrow_date": date.today(),"due_date": date.today() + timedelta(days=7)}
                         print("Item is available. Now it's on loan.")
-                        print(f"Borrow date: {loaned[self.equipment_id]['borrow_date']}")
-                        print(f"Due date: {loaned[self.equipment_id]['due_date']}")
+                        
                 else:
                     print("Item is not available.")
             else:
