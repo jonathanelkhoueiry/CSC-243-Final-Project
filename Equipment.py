@@ -18,26 +18,39 @@ class Equipment:
             if self.equipment_id not in loaned:
                 if self.status == "Available":
                         self.status = "On Loan"
+                        equipment[self.equipment_id]["status"] = "On Loan"
                         loaned[self.equipment_id] = {"name": self.name,"borrow_date": date.today(),"due_date": date.today() + timedelta(days=7)}
                         print("Item is available. Now it's on loan.")
+                        return True
                         
                 else:
                     print("Item is not available.")
+                    return False
             else:
                 print("This item is already loaned.")
+                return False
         else:
             print("ID not found.")
-    def return_equipment(self):
+            return False
+    def return_equipment(self, condition):
         if self.equipment_id in equipment:
             if self.equipment_id in loaned:
                 del loaned[self.equipment_id]
-                equipment[self.equipment_id]["status"] = "Available"
-                self.status = "Available"
-                print("Item returned.")
+                if condition == "1":
+                    equipment[self.equipment_id]["status"] = "Maintenance"
+                    self.status = "Maintenance"
+                    print("Item returned and sent for maintenance.")
+                elif condition == "2":
+                    equipment[self.equipment_id]["status"] = "Available"
+                    self.status = "Available"
+                    print("Item returned in mint condition. Now available.")
+                return True
             else:
                 print("Item was not on loan.")
+                return False
         else:
             print("ID not found.")
+            return False
     def get_details(self):
         if self.equipment_id in equipment:
             print(f"Name of {self.equipment_id} is: {self.name}")
