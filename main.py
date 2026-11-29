@@ -90,7 +90,7 @@ def find_equipment_id(chosen_type):
     for equipment_id, details in equipment.items():
 
         if (details["type"].lower() == chosen_type.lower()
-                and details["name"].lower() == chosen_name.lower()):
+                and details["name"].strip().lower() == chosen_name.lower()):
 
             return equipment_id
 
@@ -153,9 +153,7 @@ def return_equipment():
             return
 
         item.return_equipment(condition)
-
-        # Remove the loan record
-        loan_manager.return_loan(equipment_id)
+        
 
         if condition == "1":
             print(YELLOW + "\n[MAINTENANCE] Equipment has been sent for maintenance." + RESET)
