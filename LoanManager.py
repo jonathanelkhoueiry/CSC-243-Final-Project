@@ -1,3 +1,4 @@
+from Dictionary import equipment
 from Equipment import loaned
 from datetime import date , timedelta
 class LoanManager:
@@ -24,5 +25,30 @@ class LoanManager:
             return loaned[equipment_id]
         else:
             return None
+    def display_loans(self):
+        print("\n============== CURRENT LOANS ==============")
+        if not loaned:
+            print("There are no current loans.")
+            return
 
-        
+        for equipment_id, details in loaned.items():
+            equipment_name = equipment[equipment_id]["name"]
+            print("\n-----------------------------------")
+            print("Equipment Name:", equipment_name)
+            print("Equipment ID:", equipment_id)
+            print("Borrow date:", details["borrow_date"])
+            print("Due date:", details["due_date"])
+            print("-----------------------------------")
+
+    def check_overdue(self):
+        print("\n========== OVERDUE LOANS ==========")
+        found = False
+        for equipment_id, details in loaned.items():
+            if date.today() > details["due_date"]:
+                print("\nEquipment ID:", equipment_id)
+                print("Borrow date:", details["borrow_date"])
+                print("Due date:", details["due_date"])
+                print("Status: OVERDUE")
+                found = True
+        if not found:
+            print("No overdue equipment.")
