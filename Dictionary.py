@@ -2361,7 +2361,7 @@ equipment = {
     },
     "0473":{
         "type": "Gym",
-        "name": " Stationary Bike",
+        "name": "Stationary Bike",
         "status": "Available"
     },
     "0474":{
@@ -2376,32 +2376,32 @@ equipment = {
     },
     "0476":{
         "type": "Gym",
-        "name": " Smith Machine",
+        "name": "Smith Machine",
         "status": "Available"
     },
     "0477":{
         "type": "Gym",
-        "name": " Dumbells",
+        "name": "Dumbells",
         "status": "Available"
     },
     "0478":{
         "type": "Gym",
-        "name": " Barbell",
+        "name": "Barbell",
         "status": "Available"
     },
     "0479":{
         "type": "Gym",
-        "name": " Weight Plates",
+        "name": "Weight Plates",
         "status": "Available"
     },
     "0480":{
         "type": "Gym",
-        "name": "Leg Press",
+        "name": "Weight Plate",
         "status": "Available"
     },
     "0481":{
         "type": "Gym",
-        "name": " Late Pulldown",
+        "name": "Late Pulldown",
         "status": "Available"
     },
     "0482":{
@@ -2416,12 +2416,12 @@ equipment = {
     },
     "0484":{
         "type": "Gym",
-        "name": " Cable Machine ",
+        "name": "Cable Machine ",
         "status": "Available"
     },
     "0485":{
         "type": "Gym",
-        "name": " leg Extension",
+        "name": "Leg Extension",
         "status": "Available"
     },
     "0486":{
@@ -3191,7 +3191,7 @@ equipment = {
     },
     "0639":{
         "type": "Household",
-        "name": " Electric Oven",
+        "name": "Electric Oven",
         "status": "Available"
     },
     "0640":{
@@ -3211,7 +3211,7 @@ equipment = {
     },
     "0643":{
         "type": "Household",
-        "name": " Clothes Dryer",
+        "name": "Clothes Dryer",
         "status": "Available"
     },
     "0644":{
@@ -3266,7 +3266,7 @@ equipment = {
     },
     "0654":{
         "type": "Military",
-        "name": " Radio",
+        "name": "Radio",
         "status": "Available"
     },
     "0655":{
@@ -3286,7 +3286,7 @@ equipment = {
     },
     "0658":{
         "type": "Military",
-        "name": " Tent",
+        "name": "Tent",
         "status": "Available"
     },
     "0659":{
