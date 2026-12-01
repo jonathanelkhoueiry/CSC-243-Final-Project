@@ -1,3 +1,4 @@
+# akhadna hal shi +5hrs
 equipment = {
     "0001":{
         "type": "Hiking",
