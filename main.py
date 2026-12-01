@@ -1,6 +1,6 @@
 
 from Dictionary import equipment
-from Equipment import Equipment, loaned
+from Equipment import Equipment, loaned, save_data, load_data
 from LoanManager import LoanManager
 
 
@@ -125,7 +125,7 @@ def borrow_equipment():
 
                 item.borrow()
                 loan_manager.create_loan(equipment_id)
-
+                save_data()
                 print(GREEN + BOLD + "\n[SUCCESS] Successfully borrowed!" + RESET)
                 print(CYAN + f"Your equipment ID is: {equipment_id}" + RESET)
                 print(YELLOW + "Keep this ID to return your equipment." + RESET)
@@ -153,7 +153,7 @@ def return_equipment():
             return
 
         item.return_equipment(condition)
-        
+        save_data()
 
         if condition == "1":
             print(YELLOW + "\n[MAINTENANCE] Equipment has been sent for maintenance." + RESET)
@@ -168,7 +168,7 @@ def return_equipment():
 
 # MAIN PROGRAM
 def main():
-
+    load_data()
     while True:
 
         display_header()
