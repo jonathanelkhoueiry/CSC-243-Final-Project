@@ -12,19 +12,7 @@ class LoanManager:
         print("Loan successfully recorded.")
         print("Borrow Date:", borrow_date)
         print("Due Date:",due_date)
-# Return the loan , removes the id from the loaned dict 
-    def return_loan(self, equipment_id):
-        if equipment_id in loaned:
-            del loaned[equipment_id]
-            print("Loan successfully returned.")
-        else:
-            print("No loan found with this ID.")
-# Find loan , checks if the id is in the loan dict ,if not returns none
-    def find_loan(self, equipment_id):
-        if equipment_id in loaned:
-            return loaned[equipment_id]
-        else:
-            return None
+    # Display all active loans
     def display_loans(self):
         print("\n============== CURRENT LOANS ==============")
         if not loaned:
@@ -39,7 +27,7 @@ class LoanManager:
             print("Borrow date:", details["borrow_date"])
             print("Due date:", details["due_date"])
             print("-----------------------------------")
-
+    # Check which loans have passed their due date
     def check_overdue(self):
         print("\n========== OVERDUE LOANS ==========")
         found = False
